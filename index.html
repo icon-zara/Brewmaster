@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brewmaster</title>
+    <style>
+        body{
+            margin:0;
+            padding:0;
+            background: linear-gradient(to right, rgba(255, 255, 0, 0.807),pink);
+        }
+        nav{
+            background-color: hotpink;
+            display: flex;
+            justify-content: center;
+            align-items:center;
+            padding:5px 0;
+            margin:0;
+        }
+        a{
+            color:white;
+            margin:25px;
+            text-decoration: none;
+        }
+        .blend{
+            color:black;
+            background-color: white;
+            padding: 5px 10px;
+            border-radius: 10px;
+            transition: 0.3s;
+          /* Like a button*/
+        }
+        .blend:hover{
+            background-color: yellow;
+            transform:scale(1.05);
+        }
+        h1{
+            font-size: 50px;
+        }
+        .header{
+            background-color: #FF6F61;
+            height:550px;
+            text-align: center;
+            margin-top:-35px;
+        }
+        .heading-img{
+            height:350px;
+            width:500px;
+            text-align: center;
+        }
+        img{
+            width:300px;
+            height:250px;
+            border-radius: 5px;
+            margin-top: 5px;
+        }
+        .features{
+            display: flex;
+            justify-content: center;
+            align-items:center;
+            padding:5px;
+        
+        }
+        .feature{
+            background-color: white;
+            width:400px;
+            height:400px;
+            margin:15px;
+            padding:10px;
+            border-radius: 25px;
+            text-align:center;
+            box-shadow: 2px 2px 5px black;
+        }
+        .cold{
+            background-color: white;
+            width:400px;
+            height:400px;
+            margin:15px;
+            padding:10px;
+            border-radius: 25px;
+            text-align:center;
+            box-shadow:2px 2px 5px black;
+        }
+        .image_two{
+            width:150px;
+            height:200px;
+        }
+        .buy{ /*Hover effect to buy button and to explore our blends*/
+            background-color: blue;
+            width:35px;
+            color:white;  
+            border-radius: 15px;
+            padding:5px 10px;
+            margin:0 auto;
+            transition: 0.3s;
+        }
+        .buy:hover{
+            background-color:blueviolet;
+            transform: scale(1.05);
+            cursor: pointer;
+        }
+        .product{
+            display: flex;
+            justify-content: center;
+            align-items:center;
+            margin:5px 10px;
+        }
+        footer{
+            background-color: white;
+        }
+        h1{
+            text-align: center;
+        }
+        .submit {
+            background-color: blue;
+            color:white;
+            border: 2px solid black;
+            padding:5px 10px;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+        .submit:hover{
+            background-color: blueviolet;
+            transform: scale(1.05);
+            cursor:pointer;
+        }
+        .feedback{
+            background-color:cornsilk;
+            text-align: center;
+            padding:15px 10px;
+            width:350px;
+            margin:0 auto;
+            box-shadow: 2px 2px 5px black;
+            border-radius: 15px;
+        }
+        footer{
+            text-align: center;
+            margin:0;
+            padding:5px;
+            margin-top: 25px;
+        }
+        @media (max-width:600px){
+            .features{
+            display: flex;
+            flex-wrap:wrap;
+            justify-content: center;
+            align-items:center;
+            padding:5px;
+            }
+            .product{
+             display: flex;
+            flex-wrap:wrap;
+            justify-content: center;
+            align-items:center;
+            padding:5px;
+            }
+        }
+        @media (min-width:600px) and (max-width:1200px){
+            .features{
+            display: flex;
+            flex-wrap:wrap;
+            justify-content: center;
+            align-items:center;
+            padding:5px;
+            }
+            .product{
+             display: flex;
+            flex-wrap:wrap;
+            justify-content: center;
+            align-items:center;
+            padding:5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav> <!-- Link home, products , review and contact-->
+        <div class="nav">
+         <a href="#home"> Home </a>
+         <a href="#feature"> Features</a>
+         <a href="#product"> Products </a>
+         <a href="#review"> Review</a>
+         <a href="#contact"> Contact</a>
+        </div>
+    </nav>
+    
+    <section class="header" id="home">
+        <h1>Premium Artisan Coffee</h1>
+        <img src="https://yorkemporium.co.uk/cdn/shop/articles/AdobeStock_315403482_1_b207df01-70f2-407f-ab1f-64f8b66bb010.jpg?v=1756975415&width=5760" class="heading-img">
+        <p> Handcrafted coffee delivered to your door step.</p>  
+        <a href="#" class="blend"> Explore our blends</a>
+    </section>
+
+    <section id="feature">
+        <h1>Why choose Brewmaster?</h1> <!--100% organic, Quality assurance, expert roasting, fast delivery -->
+        <div class="features">
+            <div class="feature one">
+                <h3>100% Organic</h3>
+                <p> Beans are sourced from certified organic farms across the world</p>
+                <img src="https://images.unsplash.com/photo-1642613630414-1d9938f4fe02?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDI1fHx8ZW58MHx8fHx8">
+            </div>
+            <div class="feature two">
+                <h3> Quality Assurance</h3>
+                <p>If you are not satisfied with the quality you can get a refund.</p>
+                <img src="https://www.tastingtable.com/img/gallery/coffee-brands-ranked-from-worst-to-best/intro-1729697680.jpg" class="image">
+            </div>
+            <div class="feature three">
+                <h3> Expert Roasting</h3>
+                <p>We roast the beans in small bunches to ensure the quality of the beans </p>
+                <img src="https://www.colombianbrew.in/cdn/shop/collections/Roasted_Coffee_Beans_100__Arabica_1kg.png?v=1635507424">
+            </div>
+        </div>
+    </section>
+    
+    <section id="product">
+        <h1> Products </h1>
+        <div class="product">
+            <div class="cold">
+                <div class="imgs" >
+                    <img src="https://www.espressomykitchen.com/wp-content/uploads/2024/07/EMK-chocolate-cream-cold-brew-2.jpg" class="image_two">
+                </div>
+                <div class="info">
+                   <h3>Chocolate Foam Cold Brew</h3> 
+                    <p>Signature Cold Brew topped with a delicious chocolate foam to elevate your cold brew experience.</p>
+                    <p>₹150.00</p>
+                    <p class="buy">Buy</p>
+                    <!-- Anything for price like para tag and below that create a button for buying-->
+                </div>
+            </div>
+
+            <div class="cold ">
+                <div>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAYTnZtqB3GEuCJ8Hk1EaND1gy_QEeyUxsvA&s" class="image_two">
+                </div>
+                <div>
+                    <h3>Saffron Latte</h3>
+                    <p>This ancient practice blends saffron-infused milk and aromatic spices, symbolizing warmth, hospitality, and well-being.</p>
+                    <p>₹175.00</p>
+                    <p class="buy">Buy</p>
+                </div>
+            </div>
+
+            <div class="cold">
+                <div>
+                    <img src="https://www.thehungrybites.com/wp-content/uploads/2023/06/coffee-ice-cream-frappe-frappuccino-3.jpg" class="image_two">
+                </div>
+                <div>
+                    <h3>Espresso Frappuccino</h3>
+                    <p>Coffee is combined with a shot of espresso and milk, then blended with ice to give you a nice little taste</p>
+                    <p> ₹120.00</p>
+                    <p class="buy">Buy</p>
+                </div>
+            </div>
+
+            <div class="cold">
+                <div>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7oulert905RuAS02VU_nxzSy1Bl5gPNwGaA&s" class="image_two">
+                </div>
+                <div>
+                    <h3>Classic Iced Coffee</h3>
+                    <p>Savour our premium coffee made with top 3% Arabica beans in an all new iced avatar.</p>
+                    <p>₹100.00</p>
+                    <p class="buy">Buy</p>
+                </div>
+            </div>
+        </div>
+    </section>
+ <h1> Review </h1>
+    <section class="feedback" id="review"><!-- padding, width, margin border radius, box shadow, text align-->
+        <form action="server.php" method="get">
+        <br>
+        <label for="name" id="name_0"> Name</label>
+        <input type="text" id="mae_0" name="text_name">
+        <br>
+        <br>
+        <label for="email" id="email_1"> Email</label>
+        <input type="email"id=email_1 name="email_name">
+        <br>
+        <br>
+        <label for="feedback" id="name"> Feedback</label>
+        <input type="text" id="name" name="feed_name">
+        <br>
+        <br>
+        <input type="submit" id="submit" name="submit"  class="submit">
+        <!-- Need to style this-->
+        </form>
+    </section>
+
+    <footer id="contact">
+        <h3> CONTACT US </h3>
+        <p> Name- Zara Kumar</p>
+        <p> Email- brewmaster@gmail.com</p>
+    </footer>
+</body>
+</html>
